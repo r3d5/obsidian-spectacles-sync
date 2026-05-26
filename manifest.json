@@ -1,0 +1,9 @@
+{
+  "id": "spectacles-sync",
+  "name": "Spectacles Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Sync your vault to Spectacles AR glasses to explore your notes as a 3D knowledge graph.",
+  "author": "Max",
+  "isDesktopOnly": false
+}

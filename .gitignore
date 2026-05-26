@@ -1,0 +1,13 @@
+# build output (attached to GitHub releases, not committed)
+main.js
+main.js.map
+
+# dependencies
+node_modules/
+
+# local plugin data — contains your password and derived keys, never commit
+data.json
+
+# os / editor
+.DS_Store
+*.log

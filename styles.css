@@ -1,0 +1,44 @@
+.spectacles-sync-pin {
+  font-size: 48px;
+  letter-spacing: 0.2em;
+  text-align: center;
+  font-family: var(--font-monospace);
+  margin: 16px 0 8px;
+}
+
+.spectacles-sync-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.spectacles-sync-meta {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.spectacles-sync-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.spectacles-sync-qr-modal {
+  width: 600px;
+  max-width: 92vw;
+}
+
+.spectacles-sync-qr {
+  display: block;
+  width: 520px;
+  height: 520px;
+  max-width: 84vw;
+  margin: 12px auto;
+  padding: 14px;
+  background: #fff;
+  border-radius: 8px;
+  image-rendering: pixelated;
+}
